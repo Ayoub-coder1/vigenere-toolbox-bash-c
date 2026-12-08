@@ -1,0 +1,7 @@
+*.o
+*.a
+src/decipher
+src/findkey
+decipher
+findkey
+.sh-toolbox/
